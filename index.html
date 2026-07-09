@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omar | AI Workflow Automation & n8n Expert</title>
+    <meta name="description" content="AI automation freelancer specializing in n8n workflow automation and AI agent development.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    @layer theme {
+        :root {
+            --bg-primary: #0a0a0a;
+            --bg-secondary: #0f0f15;
+            --bg-card: rgba(26, 26, 46, 0.7);
+            --text-primary: #f3f4f6;
+            --text-secondary: #9ca3af;
+            --accent-primary: #ea4b71; /* n8n Pink */
+            --accent-blue: #4d90fe;
+            --accent-orange: #ff6d5a;
+            --accent-green: #10b981;
+            --accent-primary-5: rgba(234, 75, 113, 0.05);
+            --accent-primary-10: rgba(234, 75, 113, 0.1);
+            --accent-primary-20: rgba(234, 75, 113, 0.2);
+            --accent-primary-30: rgba(234, 75, 113, 0.3);
+            --accent-primary-50: rgba(234, 75, 113, 0.5);
+            --accent-glow: rgba(234, 75, 113, 0.25);
+            --border-light: rgba(255, 255, 255, 0.08);
+        }
+    }
+
+    @layer base {
+        body {
+            @apply text-[var(--text-primary)] font-['Inter',sans-serif] antialiased selection:bg-[var(--accent-primary)] selection:text-white;
+            background-color: var(--bg-primary);
+            background-image: 
+                radial-gradient(circle at 50% 0%, var(--accent-primary-10) 0%, transparent 50%),
+                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+            background-size: 100% 100%, 30px 30px, 30px 30px;
+            background-position: center top;
+            background-attachment: fixed;
+        }
+    }
+
+    @layer components {
+        .container-custom {
+            @apply max-w-6xl mx-auto px-6 lg:px-8;
+        }
+        .section-padding {
+            @apply py-24;
+        }
+        .card {
+            @apply bg-[var(--bg-card)] backdrop-blur-md border border-[var(--border-light)] rounded-2xl p-6 transition-all duration-300 hover:border-[var(--accent-primary-50)] hover:shadow-[0_0_30px_var(--accent-glow)];
+        }
+        .btn-primary {
+            @apply inline-flex items-center justify-center px-6 py-3 rounded-lg bg-[var(--accent-primary)] text-white font-medium transition-all hover:bg-[#f55a7d] hover:shadow-[0_0_20px_var(--accent-glow)];
+        }
+        .btn-secondary {
+            @apply inline-flex items-center justify-center px-6 py-3 rounded-lg bg-white/5 text-white font-medium border border-[var(--border-light)] transition-all hover:bg-white/10;
+        }
+        .badge {
+            @apply inline-flex items-center px-3 py-1 rounded-full bg-[var(--accent-primary-10)] text-[var(--accent-primary)] text-sm font-medium border border-[var(--accent-primary-20)];
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/Expertise.js"></script>
+    <script type="text/babel" src="components/Projects.js"></script>
+    <script type="text/babel" src="components/Process.js"></script>
+    <script type="text/babel" src="components/CTA.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
